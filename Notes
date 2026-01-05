@@ -1,0 +1,110 @@
+Why NLP? - to make machine understand human language & do task for us
+
+AI - system that tries learn by itself & perform task without Human intervention
+ML - subset of AI, enables a system to autonomously learn and improve, without being explicitly programmed, by feeding it large amounts of data.
+Deep learning - subset of machine learning based on artificial neural networks in which multiple layers of processing are used to extract progressively higher level features from data.
+
+NLP - can be part of ML or Deep learning & here the dataset is in the form of text.
+
+Roadmap of NLP
+
+1.	Text Preprocessing - Tokenization, Lemmatization, stopwords, Stemming.
+2.	Text Preprocessing2 - BOW, TFIDF, Unigrams, Bigrams. 
+3.	Text Preprocessing 3 - Word2Vec, Avg Word2Vec.
+4.	ML usescases.
+5.	RNN, LSTM RNN, GRU RNN - deep learning.
+6.	Text preprocessing - wordembedding(uses Word2Vec)
+7.	Bidirectional LTSM, Encoders, Decoders, Attention models.
+8.	Transformers
+9.	BERT
+
+Libraries for NLP
+1.	NLTR
+2.	SPACY
+3.	TextBlob
+
+Libraries for Deep learning
+1.	TensorFlow
+2.	PyTorch 
+3.	Hugging face
+
+ML usecase - Mail Spam classifier
+
+I/P - Email Body, Email Subject
+O/P - Spam/Ham
+
+Step 1 - Preprocessing
+1.	Tokenization - Converting sentences in to words.
+2. Stop Words - Removing unimportant words like of, to. We can create our own stop words. In NLTK library not is also included in stop word list. 
+3. Stemming - process of reducing words to base/root.
+Ex: Finally, Final, Finalized - reduce to Fina 
+go, gone, going - reduces to Go.
+
+Advantages - very fast 
+Disadvantage - Sometimes doesn't have meaning.
+
+4. To overcome this, We have Lemmatization, here we get meaningful word as it has entire dictionary of words.
+ 
+Advantage - Meaningful word
+Disadvantage - It is slow.
+
+Usecases
+
+Stemming
+1.	Spam Classiication
+2.	Review Classification
+
+Lemmatization
+1.	Text summarization
+2.	Langauage translation
+3.	Chatbot
+
+Step 2 - Preprocessing2 -- Words -> Vectors
+
+
+1.	One hot Encoding
+2.	Bag of words - ngrams
+3.	TF-IDF (term frequency - Inverse document frequency)
+4.	Word2Vec
+
+
+Basic Terminology in NLP
+1.	Corpus - collection f documents [D1, D2, D3, D4] 
+2.	Documents - D1, D2
+3.	Vocabulary - number of Unique words
+4.	Words 
+
+Dataset
+D1 - the food id good
+D2 - The food is bad
+D3 - Pizza is amazing
+D4 - Burger is bad
+
+
+Dataset -> Text preprocessing1(Toeknization, lowering the case of words)-> Text preprocessing 2(Stemming, Lemmatization, stop words) -> Words to Vectors(BOW, TFIDF, Word2vec)
+
+
+One hot encoding
+
+BagofWords
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
