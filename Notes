@@ -7,7 +7,7 @@ Deep learning - subset of machine learning based on artificial neural networks i
 NLP - can be part of ML or Deep learning & here the dataset is in the form of text.
 
 Roadmap of NLP
-
+-------------------
 1.	Text Preprocessing - Tokenization, Lemmatization, stopwords, Stemming.
 2.	Text Preprocessing2 - BOW, TFIDF, Unigrams, Bigrams. 
 3.	Text Preprocessing 3 - Word2Vec, Avg Word2Vec.
@@ -19,11 +19,13 @@ Roadmap of NLP
 9.	BERT
 
 Libraries for NLP
+------------------
 1.	NLTR
 2.	SPACY
 3.	TextBlob
 
 Libraries for Deep learning
+----------------------------
 1.	TensorFlow
 2.	PyTorch 
 3.	Hugging face
@@ -34,6 +36,7 @@ I/P - Email Body, Email Subject
 O/P - Spam/Ham
 
 Step 1 - Preprocessing
+----------------------
 1.	Tokenization - Converting sentences in to words.
 2. Stop Words - Removing unimportant words like of, to. We can create our own stop words. In NLTK library not is also included in stop word list. 
 3. Stemming - process of reducing words to base/root.
@@ -48,20 +51,21 @@ Disadvantage - Sometimes doesn't have meaning.
 Advantage - Meaningful word
 Disadvantage - It is slow.
 
-Usecases
-
+Usecase
+------
 Stemming
+-------------
 1.	Spam Classiication
 2.	Review Classification
 
 Lemmatization
+-------------------
 1.	Text summarization
 2.	Langauage translation
 3.	Chatbot
 
 Step 2 - Preprocessing2 -- Words -> Vectors
-
-
+------------------------
 1.	One hot Encoding
 2.	Bag of words - ngrams
 3.	TF-IDF (term frequency - Inverse document frequency)
@@ -69,6 +73,7 @@ Step 2 - Preprocessing2 -- Words -> Vectors
 
 
 Basic Terminology in NLP
+---------------------------
 1.	Corpus - collection f documents [D1, D2, D3, D4] 
 2.	Documents - D1, D2
 3.	Vocabulary - number of Unique words
@@ -80,14 +85,63 @@ D2 - The food is bad
 D3 - Pizza is amazing
 D4 - Burger is bad
 
-
 Dataset -> Text preprocessing1(Toeknization, lowering the case of words)-> Text preprocessing 2(Stemming, Lemmatization, stop words) -> Words to Vectors(BOW, TFIDF, Word2vec)
 
+1. One hot encoding
+---------------------
+Corpus - [A man eat food
+Cat eat food
+People watch krish YT]
 
-One hot encoding
+Vocabulary - 9
+A Man eat food cat people watch krish YT
+one hot encoding format
+for 1st document/sentence D1 - [[1 0 0 0  ]
+      [ 0 1 0 0 ]
+      .......]
+D2 - [1 0 0 ], [ 0 1 0 ], [0 0 1]
+Advantage - simple to implement, Intuitive
+Disadvantage - Sparse matrix, 
+               out of vocabulary , 
+               No fixed size, 
+               Semantic meaning between word is not captured
 
-BagofWords
+2. BagofWords
+---------------
+D1 - He is a good boy 
+D2 - She is a good girl
+D3 - Boy & Girl are good
 
+After removing stop words & lower all words
+D1 - Good boy
+D2 - Good girl
+D3 - boy girl good
+
+Vocabulary - Frequency
+Good - 3
+boy - 3 
+girl - 3
+
+frequency 1 f2 f3
+good boy girl
+D1 - 1 1 0 
+D2 - 1 0 1 
+D3 - 1 1 1 
+
+Advantage - simple & Intuitive
+Disadvantage - Sparse, 
+               OOV(Out of vocabulary)
+               Ordering of words changed
+               Semantic menaing is not captured
+
+N-grams
+--------
+
+    Good  boy Girl goodboy goodgirl
+D1 1 1 0 1 0
+D2 1 0 1 0 1
+D3 1 1 1 0 0 
+               
 
 
 
